@@ -36,11 +36,4 @@ Welcome to the Outfit_Diary wiki!
 * Image uploading and retrieving data from firebase server with image uri according to user ID.
 * Repetition of codes have been minimized
 
-# Technical Improvement 
-Designing can be made better and easier making better interface.
-Facebook login can be implemented, so use can register easily.
-Length of codes can be reduced to enhance the speed of application.
-Better design and reduced code can optimize speed of application.
-Image can be rotated according to the view on device.
-Search the dress by colour, date and dress time.
 
