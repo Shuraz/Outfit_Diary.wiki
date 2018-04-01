@@ -1,4 +1,5 @@
 Welcome to the Outfit_Diary wiki!
+This application give dressing idea for various occisions and also helps to organise the dresses.
 ***
 
 
@@ -35,5 +36,4 @@ Welcome to the Outfit_Diary wiki!
 * Utility package has been created for email validation.
 * Image uploading and retrieving data from firebase server with image uri according to user ID.
 * Repetition of codes have been minimized
-
 
